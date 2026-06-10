@@ -92,6 +92,6 @@ Open the project folder in Visual Studio and press **Ctrl + F5**
 ## 👩‍💻 Developed By
 
 **Manal Shahnawaz**
-Foundation for Advancement of Science and Technology (FAST)
+(FAST NUCES)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/manal-shahnawaz-2176193b3)
